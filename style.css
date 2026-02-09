@@ -1,0 +1,125 @@
+/* start */
+body{
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ height: 100vh;
+    background-color: rgb(133, 186, 186);
+}
+@keyframes  nav {
+    0%{
+        opacity:0;
+    }
+    50%{
+    opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+    }
+}
+.navbar{
+  animation: nav forwards 1s ;
+box-shadow: 0px 0px 999999999px rgb(133, 186, 186);
+    position: relative;
+    background-color: white;
+    padding-inline: 90px;
+    padding-block: 40px;
+    border-radius: 9999px;
+    
+}
+input{
+    display: none;
+}
+@keyframes a {
+    0%{
+        opacity:0;
+    }
+    50%{
+    opacity: 0;
+    }
+    100%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+    }
+}
+label{
+opacity: 0;
+    animation: a forwards 1s ;
+    top: 0px ;
+    left: 0px ;
+    transition: 0.5s;
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+    padding: 31px;
+    color: black;
+    margin-right: 10px;
+ font-size: 40px ;
+
+}
+.la{
+    animation-delay: 0.2s;
+}
+.lb{
+    animation-delay: 0.5s;
+}
+.lc{
+    animation-delay: 0.8s;
+}
+.hov{
+    transition: 0.5s;
+    opacity: 0;
+    position: absolute;
+    content: "";
+    border-radius: 9999px;
+    padding:60px ;
+   background-color:rgb(133, 186, 186) ;
+    top: -40px ;
+    left: 85px;
+
+}
+#a:checked~.hov{
+    left: 85px;
+    top:-40px;
+    opacity: 1;
+}
+#a:checked~.la{
+    text-shadow: 0px 0px 10px white;
+top: -40px;
+left: 3px;
+    color: white;
+border-radius: 999px;
+border:  2px solid white;
+font-size: 30px ;
+}
+#b:checked~.hov{
+    opacity: 1;
+    transform: translateX(125px);
+}
+#b:checked~.lb{
+    text-shadow: 0px 0px 10px white;
+    top: -40px;
+left: 1.2px;
+    color: white;
+border-radius: 999px;
+border:  2px solid white;
+font-size: 30px ;
+}
+#c:checked~.hov{
+    opacity: 1;
+    transform: translateX(260px);
+}
+#c:checked~.lc{
+    text-shadow: 0px 0px 10px white;
+    top: -40px;
+left: 11px;
+    color: white;
+border-radius: 999px;
+border:  2px solid white;
+font-size: 30px ;}
+/* end */
