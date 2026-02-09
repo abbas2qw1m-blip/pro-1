@@ -1,0 +1,237 @@
+body{
+   height: 100vh;
+background: url(puc/ubisoft-posts-a-new-artwork-from-assassin-s-creed-shadows-cover67894625921f9.jpg);
+background-attachment: fixed;
+background-position: center;
+background-size: cover;
+}
+header{
+    margin-bottom: 20;
+margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 21px;
+}
+.logo img {
+    height: 70px;
+    filter: drop-shadow(0px 0px 0px red);
+animation: logo 7s  alternate infinite;
+
+}
+@keyframes logo {
+    0%{
+        filter: drop-shadow(0px 0px 0px red);
+    }
+    50%{
+        filter: drop-shadow(0px 0px 6px red);
+    }
+    75%,100%{
+        filter: drop-shadow(0px 0px 10px red);
+    }
+    to {
+        filter: drop-shadow(0px 0px 10px red);
+    }
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+  gap: 31px;  
+}
+nav ul li {
+    list-style: none;
+}
+nav ul li a {
+    margin: 3px;
+    font-family: sans-serif;
+    text-decoration: none;
+    color: white;
+  font-size: 21px;
+  padding-bottom: 10px;
+  margin-left: 21px;
+  border: 2px solid transparent;
+  text-transform: capitalize;
+  transition: 0.5s;
+  font-weight: 777;
+}
+.active{
+  border-bottom: red 2px solid ;
+  color: red;
+}
+nav ul li a:hover{
+    border-bottom: 2px solid red ;
+    color: red;
+}
+.in{
+    transition: 0.5s;
+    padding-inline:21px ;
+padding-block: 12px;
+text-decoration: none;
+font-size: 20px;
+color: rgb(188, 188, 188);
+text-transform: uppercase;
+background-color: rgb(131, 4, 4);
+border-radius: 9px;
+border: 2px solid rgb(131, 4, 4);
+margin-right:  21px;
+transform: skew(12deg);
+}
+.in:hover{
+    color: red;
+    background-color: transparent;
+}
+hr{
+    opacity: 0.2;
+}
+
+.hero    {
+margin-right: 22px;
+    flex-direction: column;
+ align-items: center;
+justify-content: center;
+display: flex;
+height: 100vh;
+color:rgb(176, 147, 147,10);
+text-align: center;
+}
+.text-hero{
+    margin-bottom: 22px;
+    color: white;
+    font-size: 80px;
+    font-weight: 666;
+ text-shadow: 0px 0px 20px rgb(255, 0, 0);
+    font-family: sans-serif;
+}
+
+.about{
+ 
+    display: flex;
+    border-radius: 21px;
+    background-color: rgb(0, 0, 0,0.9);
+    height: 80vh;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+.img-a img {
+
+object-fit:cover;
+height: 500px;
+border-radius: 99999px;
+margin-right: 44px;
+z-index: 99999;
+    width: 500px;
+}
+.txt-a{
+    font-family: sans-serif;
+    font-family: 777;
+    display: flex;
+    flex-direction: column;
+    padding: 21px ;
+    border-radius: 21px ;
+    font-size: 30px ;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.g{
+    font-size: 60px;
+    color: red ;
+font-weight: 888;
+}
+footer{
+        background-color: rgb(0, 0, 0,0.9);
+    height: 100px;
+    color: red;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.txt-f a {
+    transition: .5s
+    ;
+    padding-inline: 12px;
+    padding-block: 21px;
+    color: white ;
+ border-radius: 9px ;
+    background-color: red;
+font-family: sans-serif;
+font-weight: 888;
+    text-decoration: none;
+    margin-left: 21px ;
+}
+.txt-f a:hover{
+    background-color: transparent;
+    color: red;
+    
+} 
+.copy i{
+font-size: 20px ;
+color: red ;
+transform: translateX(-90px );
+animation:  copy 4s alternate infinite ;
+
+}
+@keyframes copy {
+    0%{
+        filter: drop-shadow(0px 0px 0px red);
+    }
+    50%{
+        filter: drop-shadow(0px 0px 6px red);
+    }
+    100%{
+        filter: drop-shadow(0px 0px 10px red);
+    }
+}
+.so i{
+    transition: 0.5s;
+    font-size: 40px;
+    margin-left: 21px ;
+}
+.fa-youtube:hover{
+transform: scale(1.2);
+text-shadow: 0px 0px 10px red ;
+}
+.fa-instagram:hover{
+ transform: scale(1.2);
+text-shadow: 0px 0px 10px red ;   
+}
+
+/* aimation  */
+
+header a, header ul li   {
+    animation:  header  forwards 0.6s  
+;
+animation-delay: calc(.2s*var(--i)) ;
+opacity: 0;
+}
+@keyframes header {
+    0%{
+        opacity: 0;
+    }
+    50%{
+    opacity: 0;    
+    }
+    100%{
+        opacity: 1;
+    }
+}
+.hero  .text-hero  , .hero .text {
+    animation: forwards hero 2s ;
+animation-delay: calc( .5s * var (--h));
+opacity: 0;
+}
+@keyframes hero {
+    0%{
+        opacity: 0;
+    }
+    50%{
+    opacity: 0;    
+    }
+    100%{
+        opacity: 1;
+    }
+}
+
+
+
